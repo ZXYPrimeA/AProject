@@ -4,18 +4,18 @@ Copyright (c) 2026 ZXYPrimeA
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, and distribute copies of the Software,
-and to permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
+in the Software for non-commercial purposes only, including without limitation 
+the rights to use, copy, modify, merge, publish, and distribute copies of the 
+Software, and to permit persons to whom the Software is furnished to do so, 
+subject to the following conditions:
 
-1. The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
+1. The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-2. The Software, and any derivative works thereof, may not be used, copied,
-modified, merged, published, distributed, sublicensed, or sold for any
-commercial purpose or financial gain without the explicit prior written
-permission of the copyright holder.
+2. The Software, and any derivative works thereof, may not be used, copied, 
+modified, merged, published, distributed, sublicensed, or sold for any commercial 
+purpose or financial gain without the explicit prior written permission of the 
+copyright holder.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
