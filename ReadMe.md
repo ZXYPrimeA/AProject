@@ -1,10 +1,5 @@
 # 🖥️ Apropos OS (AProject)
 
-![Version](https://shields.io)
-![Language](https://shields.io)
-![Platform](https://shields.io)
-![License](https://shields.io)
-
 Лёгкая, ламповая и кастомная псевдо-ОС (интерактивная командная оболочка) на чистом **Lua**, созданная специально для **Termux**.
 
 ```text
